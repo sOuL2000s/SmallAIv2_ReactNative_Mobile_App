@@ -38,7 +38,7 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      // No "react-native-voice" here as per the previous fix attempts
+      
     ]
   }
 }
