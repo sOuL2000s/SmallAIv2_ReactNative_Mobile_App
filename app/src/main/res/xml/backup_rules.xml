@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- TODO: Specify what files you would like to backup. See https://developer.android.com/training/data-storage/manage-data/auto-backup -->
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+    <include domain="file" path="." />
+    <exclude domain="cache" path="." />
+</full-backup-content>
